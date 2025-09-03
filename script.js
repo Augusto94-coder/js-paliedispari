@@ -14,9 +14,11 @@ if (isPalindroma(parola)) {
   console.log("La parola non è palindroma.");
 }
 
+
 function isPalindroma(str) {
   
-  str = str.toLowerCase()
+  str = str.toLowerCase();
+  str = str.split(" ").join("");
   let invertita = str.split('').reverse().join('');
   return str === invertita;
 }
